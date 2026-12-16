@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Curious Learning Lab</title>
+<meta name="claude:search" content="The Curious Learning Lab is an independent educational website by Suganti Veerapandian offering immersive 3D learning journeys for children aged 5 to 7. Visitors explore a floating universe of thirteen discovery worlds, launch the playable Space Explorer journey, read the creator's story and browse the learning approach and roadmap. It looks like a premium edtech brand site or interactive science-museum homepage, in deep navy with turquoise, purple, coral and gold.">
+<meta name="description" content="Immersive 3D learning journeys for curious children aged 5–7. Start with Space Explorer: travel the Solar System, visit eight planets and journey to Earth's core. An independent educational innovation project by Suganti Veerapandian.">
+<meta property="og:title" content="The Curious Learning Lab — Little minds. Big questions. Endless discoveries.">
+<meta property="og:description" content="Immersive 3D learning journeys for curious children aged 5–7, created by Suganti Veerapandian.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="se-solar-system.jpg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="unzip-note" style="padding:14px 18px;margin:10px;border:3px solid #ff6b5b;border-radius:12px;font:600 18px/1.5 system-ui,sans-serif;background:#fff3f1;color:#3a0a00"><b>This page is missing its design files.</b> Please extract the whole zip first (right-click the zip, choose <b>Extract All</b>), then open <b>index.html</b> from the extracted folder.</div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#home" aria-label="The Curious Learning Lab, home">
+    <img src="logo.svg" alt="" width="40" height="40">
+    <span><b>The Curious</b><b>Learning Lab</b></span>
+  </a>
+  <nav aria-label="Main">
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span><i class="sr">Menu</i></button>
+    <ul id="links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Suganti</a></li>
+      <li><a href="#journeys">Discovery Journeys</a></li>
+      <li><a href="#space-explorer">Space Explorer</a></li>
+      <li><a href="#approach">My Learning Approach</a></li>
+      <li><a href="#learning-journey">My Learning Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <a class="btn sm" href="#journeys">Explore now</a>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="eyebrow">Little minds. Big questions. Endless discoveries.</p>
+    <h1>What if learning felt like an <em>adventure?</em></h1>
+    <p class="lead">What if children could travel through space, dive into the deepest oceans, walk among dinosaurs, explore the human body and discover how everyday technology works?</p>
+    <p class="lead2">Not through textbooks alone. Through immersive 3D experiences, interactive discovery and learning that brings curiosity to life.</p>
+    <div class="cta">
+      <a class="btn" href="#journeys">Explore the journeys</a>
+      <a class="btn ghost" href="#about">Meet the creator</a>
+    </div>
+  </div>
+  <div class="hero-stage" id="stage" aria-label="A universe of thirteen discovery worlds. Select a world to learn about its journey.">
+    <canvas id="worlds" aria-hidden="true"></canvas>
+    <div id="worldLabels"></div>
+    <div class="orbs-fallback" id="orbsFallback"></div>
+    <p class="stage-hint">Tap a world to explore it · Space Explorer is open now</p>
+  </div>
+</section>
+
+<!-- SPACE EXPLORER FEATURE -->
+<section class="feature" id="space-explorer">
+  <div class="wrap feature-grid">
+    <div class="feature-copy">
+      <p class="status live"><i></i>Journey 01 · Available now</p>
+      <h2>Space Explorer</h2>
+      <p class="tag">The universe is your classroom.</p>
+      <p>Travel through space, discover the Solar System, explore the eight planets, understand the Sun and journey deep inside Earth, guided by Cosmo, a friendly robot narrator.</p>
+      <ul class="ticks">
+        <li>Interactive 3D Solar System with real and easy-view scales</li>
+        <li>Eight planets to fly around, zoom and compare</li>
+        <li>A cutaway Earth, from crust to inner core</li>
+        <li>Spoken narration for every step, plus games and a five-level challenge</li>
+        <li>Augmented reality on supported devices</li>
+      </ul>
+      <div class="cta"><a class="btn" href="space-explorer.html">Start Space Explorer</a><button class="btn ghost" data-open="space">See what’s inside</button></div>
+    </div>
+    <div class="feature-shots">
+      <figure class="shot s1"><img src="se-solar-system.jpg" alt="Space Explorer: the 3D Solar System with the Sun, planets, orbits and asteroid belt" loading="lazy"></figure>
+      <figure class="shot s2"><img src="se-earth-layers.jpg" alt="Space Explorer: a cutaway Earth showing crust, mantle, outer core and inner core" loading="lazy"></figure>
+      <figure class="shot s3"><img src="se-saturn.jpg" alt="Space Explorer: Saturn and its rings in 3D" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEYS -->
+<section class="journeys" id="journeys">
+  <div class="wrap">
+    <p class="eyebrow">Discovery journeys</p>
+    <h2>Choose your next adventure.</h2>
+    <p class="sub">Thirteen worlds. Endless questions. A lifetime of curiosity.</p>
+    <div class="status-row" role="list">
+      <span role="listitem" class="pill live"><i></i>01 Space Explorer — available now</span>
+      <span role="listitem" class="pill dev"><i></i>02–13 — in development</span>
+    </div>
+    <div class="jgrid" id="jgrid"></div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section class="roadmap" id="roadmap">
+  <div class="wrap">
+    <p class="eyebrow">How the lab will grow</p>
+    <h2>One journey at a time.</h2>
+    <p class="sub">Space Explorer is live today. The other twelve worlds are being designed now. The order below is the current plan and may change.</p>
+    <ol class="road" id="road"></ol>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section class="approach" id="approach">
+  <div class="wrap">
+    <p class="eyebrow">My learning approach</p>
+    <h2>How children learn here.</h2>
+    <p class="sub">Big ideas made small enough to hold. Every journey moves through five simple steps, so complex topics become something a five-year-old can see, hear, touch and explain.</p>
+    <div class="pillars" id="pillars"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <figure class="portrait">
+      <img src="suganti-veerapandian.jpg" alt="Portrait of Suganti Veerapandian" width="900" height="1352">
+      <figcaption>Suganti Veerapandian<br><span>Creator, The Curious Learning Lab</span></figcaption>
+    </figure>
+    <div class="story">
+      <p class="eyebrow">About Suganti</p>
+      <h2>A little about the person behind the curiosity.</h2>
+      <p class="name">Suganti Veerapandian</p>
+      <p class="roles"><span>Education Professional</span><span>Working Mother</span><span>Lifelong Learner</span><span>Educational Innovation Enthusiast</span></p>
+      <blockquote class="open">I didn’t start this because I had all the answers. I started because I had so many questions.</blockquote>
+      <div class="cols">
+        <p>As a working mother, I often wondered how I could explain the big, complicated world to my little boy in a way he could actually understand.</p>
+        <p>I wanted him to see the planets, not just memorise their names. To explore the human body, not just look at a textbook picture. To understand how a computer works, not just know how to use one.</p>
+        <p>He asks questions. He wants to know how things work, and what lies beyond what he can see. And I kept asking myself: how do I explain something so big to someone so little? How do I help him understand, rather than simply memorise?</p>
+        <p>So I began exploring technology, instructional design and immersive learning. Augmented reality, virtual reality and educational technology opened up exciting possibilities, and I started imagining a different kind of learning experience.</p>
+        <p>What if a child could travel through the Solar System from a laptop? Zoom into Earth and discover its inner core? Explore the ocean, walk among dinosaurs, or discover how the human brain works, through beautiful 3D worlds, simple language, audio storytelling and hands-on exploration?</p>
+        <p>The Curious Learning Lab is my way of turning that curiosity into something meaningful. It is my independent learning and educational innovation project, built one journey at a time, with one simple belief: children do not need to know everything at once. They need opportunities to discover, question, explore and understand.</p>
+        <p>It is a little experiment from one curious mother, with the hope of inspiring many more curious little minds. And sometimes, the best way to teach a curious child is to become curious alongside them.</p>
+      </div>
+      <figure class="philo">
+        <blockquote>“I don’t want my little boy to simply remember that Saturn has rings. I want him to explore Saturn, see its rings, understand what they are made of and tell me why they are special.”</blockquote>
+        <figcaption>That is the kind of learning experience I want to create.</figcaption>
+      </figure>
+    </div>
+  </div>
+  <p class="closing">Built with curiosity. Inspired by a little learner. Created for many more.</p>
+</section>
+
+<!-- LEARNING JOURNEY -->
+<section class="certs" id="learning-journey">
+  <div class="wrap">
+    <p class="eyebrow">Professional learning</p>
+    <h2>My learning journey.</h2>
+    <p class="sub">Continuously learning, exploring and developing new ways to make education meaningful.</p>
+    <div class="cgrid" id="cgrid"></div>
+    <blockquote class="reflect">“My learning journey continues as I explore how instructional design, emerging technology and immersive experiences can create better learning opportunities for children.”</blockquote>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap contact-card">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Curious about the lab?</h2>
+      <p>Parents, early childhood educators, primary teachers and fellow educational innovators are warmly welcome to share ideas, feedback and questions about The Curious Learning Lab.</p>
+    </div>
+    <div id="contactBox" class="contact-box"></div>
+  </div>
+</section>
+
+<!-- FINAL MESSAGE -->
+<section class="finale">
+  <div class="wrap">
+    <p>I am a working mother who wanted to find a more exciting way to teach a curious little boy.</p>
+    <p>That curiosity became an idea.</p>
+    <p>That idea is becoming a learning world.</p>
+    <p class="big">And this is just the beginning.</p>
+    <a class="btn" href="space-explorer.html">Start Space Explorer</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><img src="logo.svg" alt="" width="48" height="48"><p class="fname">The Curious Learning Lab</p><p>An independent educational innovation project by Suganti Veerapandian.</p><p>Built with curiosity. Inspired by a little learner. Created for many more.</p></div>
+    <div><p class="fh">Explore</p><a href="#journeys">Discovery Journeys</a><a href="space-explorer.html">Space Explorer</a><a href="#approach">Learning Approach</a><a href="#roadmap">Roadmap</a></div>
+    <div><p class="fh">About</p><a href="#about">About Suganti</a><a href="#learning-journey">My Learning Journey</a><a href="#contact">Contact</a></div>
+  </div>
+  <div class="wrap legal"><p>© 2026–2027 The Curious Learning Lab. All rights reserved.</p><p>An independent project. Not affiliated with NASA, any university, school or government institution. Space Explorer uses public science information from agencies such as NASA, ESA, USGS and NOAA, credited inside the app.</p></div>
+</footer>
+
+<div class="modal" id="jmodal" role="dialog" aria-modal="true" aria-labelledby="jmTitle" hidden><div class="mcard" id="jmBody" tabindex="-1"></div></div>
+<div class="modal" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate preview" hidden><div class="lb"><button class="x" id="lbX" aria-label="Close">×</button><img id="lbImg" alt=""></div></div>
+
+<script src="site.js"></script>
+</body>
+</html>
